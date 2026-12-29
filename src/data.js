@@ -12,7 +12,7 @@ export const profile = {
 
 export const skills = [
   { group: "Frontend", items: ["HTML5", "CSS3", "JavaScript", "React.js", "Tailwind CSS","Next.js"] },
-  { group: "Backend", items: ["Node.js", "Express.js", "REST APIs", "JWT Authentication","NestJS","RESTful APIs","Socket.IO","bcrypt"]},
+  { group: "Backend", items: ["Node.js", "Express.js","JWT Authentication","NestJS","RESTful APIs","Socket.IO","bcrypt"]},
   { group: "Databases", items: ["MongoDB", "MySQL", "Sequelize", "Mongoose","PostgreSQL"] },
   {group:"Cloud & DevOps", items:["AWS (EC2, RDS, S3)","Git", "GitHub","CI/CD","Docker","Jenkins","Nginx","PM2","Postman","Vercel"]},
   { group:"Languages",items:["TypeScript","JavaScript","Java"]}
