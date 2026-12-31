@@ -25,6 +25,7 @@ export default function ProjectCard({ project }) {
         <div className="mt-6 flex items-center gap-4 border-t border-slate-100 pt-5">
           {project.github && <a className="inline-flex items-center gap-2 text-sm font-bold text-ink hover:text-indigo-600" href={project.github} target="_blank" rel="noreferrer"><Github size={16} /> Source code</a>}
           {project.live && <a className="inline-flex items-center gap-2 text-sm font-bold text-indigo-600 hover:text-indigo-800" href={project.live} target="_blank" rel="noreferrer"><ExternalLink size={15} /> Live demo</a>}
+          {project.video_demo && <a className="inline-flex items-center gap-2 text-sm font-bold text-indigo-600 hover:text-indigo-800" href={project.video_demo} target="_blank" rel="noreferrer"><ExternalLink size={15} />Vide Demo</a>}
           {!project.live && <span className="text-xs text-slate-400">Live demo link can be added</span>}
         </div>
       </div>
