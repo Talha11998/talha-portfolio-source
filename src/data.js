@@ -11,10 +11,10 @@ export const profile = {
 };
 
 export const skills = [
-  { group: "Frontend", items: ["HTML5", "CSS3", "JavaScript", "React.js", "Tailwind CSS","Next.js"] },
+  { group: "Frontend", items: ["HTML5", "CSS3", "JavaScript", "React.js", "Tailwind CSS","Next.js","Redux"] },
   { group: "Backend", items: ["Node.js", "Express.js","JWT Authentication","NestJS","RESTful APIs","Socket.IO","bcrypt"]},
   { group: "Databases", items: ["MongoDB", "MySQL", "Sequelize", "Mongoose","PostgreSQL"] },
-  {group:"Cloud & DevOps", items:["AWS (EC2, RDS, S3)","Git", "GitHub","CI/CD","Docker","Jenkins","Nginx","PM2","Postman","Vercel"]},
+  { group:"Cloud & DevOps", items:["AWS (EC2, RDS, S3)", "Version Control","Git", "GitHub","CI/CD","Docker","Jenkins","Nginx","PM2","Postman","Vercel"]},
   { group:"Languages",items:["TypeScript","JavaScript","Java"]}
 ];
 
