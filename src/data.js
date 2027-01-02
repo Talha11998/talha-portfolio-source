@@ -40,7 +40,6 @@ export const projects = [
     stack: ["React", "Node.js", "Express", "Sequelize", "MySQL", "Cashfree"],
     github: "https://github.com/Talha11998/Expense_tracker-main",
     live: "https://expense-tracker-main-tau.vercel.app/login",
-    video_demo:"https://lnkd.in/p/dSzvgY7Y",
     accent: "from-emerald-500 to-teal-500",
     mark: "₹",
   },
